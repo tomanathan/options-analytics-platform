@@ -53,15 +53,15 @@ make report                          # after score_spreads finishes: docs/result
 <!-- results:start -->
 | Out-of-sample metric | Risk-neutral | Calibrated | Change |
 | --- | ---: | ---: | ---: |
-| Brier score | 0.1277 | 0.1306 | +0.0030 |
-| Log loss (nats) | 0.3950 | 0.4007 | +0.0057 |
-| Expected calibration error | 0.0295 | 0.0219 | -0.0076 |
+| Brier score | 0.1276 | 0.1306 | +0.0030 |
+| Log loss (nats) | 0.3949 | 0.4007 | +0.0058 |
+| Expected calibration error | 0.0293 | 0.0220 | -0.0074 |
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | TSLA | 2026-11-27 | 2026-12-11 | 14 | 387.5/385 | 1.13 | 0.41 | 70.0% | 64.9% | 29.61% |
-| 2 | GOOGL | 2026-11-27 | 2026-12-11 | 14 | 272.5/270 | 1.05 | 0.40 | 67.1% | 59.9% | 17.16% |
-| 3 | XLF | 2026-11-27 | 2026-12-11 | 14 | 56.5/55.5 | 0.29 | 0.02 | 80.5% | 77.0% | 15.22% |
+| 1 | NVDA | 2026-11-30 | 2026-12-11 | 11 | 150/149 | 0.67 | 0.20 | 60.3% | 53.0% | 80.24% |
+| 2 | NVDA | 2026-11-30 | 2026-12-11 | 11 | 150/148 | 1.00 | 0.45 | 62.2% | 57.4% | 27.01% |
+| 3 | TSLA | 2026-11-30 | 2026-12-14 | 14 | 400/395 | 2.22 | 0.05 | 69.0% | 62.1% | 27.66% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
