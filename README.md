@@ -54,14 +54,14 @@ make report                          # after score_spreads finishes: docs/result
 | Out-of-sample metric | Risk-neutral | Calibrated | Change |
 | --- | ---: | ---: | ---: |
 | Brier score | 0.1276 | 0.1306 | +0.0030 |
-| Log loss (nats) | 0.3949 | 0.4007 | +0.0058 |
-| Expected calibration error | 0.0293 | 0.0220 | -0.0074 |
+| Log loss (nats) | 0.3949 | 0.4006 | +0.0057 |
+| Expected calibration error | 0.0294 | 0.0219 | -0.0074 |
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 2026-11-30 | 2026-12-11 | 11 | 150/149 | 0.67 | 0.20 | 60.3% | 53.0% | 80.24% |
-| 2 | NVDA | 2026-11-30 | 2026-12-11 | 11 | 150/148 | 1.00 | 0.45 | 62.2% | 57.4% | 27.01% |
-| 3 | TSLA | 2026-11-30 | 2026-12-14 | 14 | 400/395 | 2.22 | 0.05 | 69.0% | 62.1% | 27.66% |
+| 1 | MSFT | 2026-12-02 | 2026-12-16 | 14 | 470/465 | 2.33 | 0.90 | 67.1% | 59.7% | 27.18% |
+| 2 | MSFT | 2026-12-02 | 2026-12-16 | 14 | 470/460 | 3.83 | 2.30 | 69.0% | 62.4% | 16.19% |
+| 3 | MSFT | 2026-12-02 | 2026-12-16 | 14 | 455/450 | 1.41 | 0.30 | 82.2% | 78.1% | 16.02% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
