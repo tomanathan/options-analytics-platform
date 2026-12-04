@@ -59,9 +59,9 @@ make report                          # after score_spreads finishes: docs/result
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | MSFT | 2026-12-02 | 2026-12-16 | 14 | 470/465 | 2.33 | 0.90 | 67.1% | 59.7% | 27.18% |
-| 2 | MSFT | 2026-12-02 | 2026-12-16 | 14 | 470/460 | 3.83 | 2.30 | 69.0% | 62.4% | 16.19% |
-| 3 | MSFT | 2026-12-02 | 2026-12-16 | 14 | 455/450 | 1.41 | 0.30 | 82.2% | 78.1% | 16.02% |
+| 1 | AMD | 2026-12-03 | 2026-12-16 | 13 | 490/475 | 7.58 | 2.25 | 69.0% | 62.4% | 28.88% |
+| 2 | AMD | 2026-12-03 | 2026-12-16 | 13 | 480/460 | 8.73 | 5.15 | 69.0% | 62.4% | 23.98% |
+| 3 | AMD | 2026-12-03 | 2026-12-16 | 13 | 470/460 | 4.27 | 0.65 | 69.0% | 62.4% | 23.54% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
