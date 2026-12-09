@@ -59,9 +59,9 @@ make report                          # after score_spreads finishes: docs/result
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | TSLA | 2026-12-07 | 2026-12-21 | 14 | 360/355 | 2.73 | 0.30 | 69.9% | 64.4% | 55.48% |
-| 2 | AMD | 2026-12-07 | 2026-12-31 | 24 | 425/420 | 3.12 | 0.75 | 58.6% | 51.5% | 55.94% |
-| 3 | AMD | 2026-12-07 | 2026-12-21 | 14 | 425/415 | 5.30 | 2.00 | 58.6% | 52.0% | 26.70% |
+| 1 | AMZN | 2026-12-08 | 2026-12-21 | 13 | 255/250 | 1.88 | 0.15 | 74.0% | 68.9% | 22.94% |
+| 2 | AMD | 2026-12-08 | 2026-12-21 | 13 | 405/400 | 2.33 | 0.05 | 62.0% | 57.2% | 20.30% |
+| 3 | AMD | 2026-12-08 | 2026-12-21 | 13 | 415/410 | 2.38 | 1.10 | 62.0% | 57.2% | 18.52% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
