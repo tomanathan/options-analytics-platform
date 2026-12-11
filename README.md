@@ -59,9 +59,9 @@ make report                          # after score_spreads finishes: docs/result
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | AMD | 2026-12-09 | 2026-12-23 | 14 | 432.5/420 | 6.02 | 1.95 | 68.3% | 60.9% | 22.62% |
-| 2 | AMD | 2026-12-09 | 2026-12-23 | 14 | 432.5/410 | 10.17 | 6.45 | 68.3% | 60.9% | 21.14% |
-| 3 | AMD | 2026-12-09 | 2026-12-23 | 14 | 437.5/425 | 6.68 | 2.40 | 54.4% | 45.8% | 20.31% |
+| 1 | MSFT | 2026-12-10 | 2026-12-24 | 14 | 437.5/432.5 | 2.85 | 0.55 | 67.0% | 59.7% | 52.12% |
+| 2 | MSFT | 2026-12-10 | 2026-12-24 | 14 | 437.5/427.5 | 4.52 | 2.05 | 69.0% | 62.1% | 25.88% |
+| 3 | GOOGL | 2026-12-10 | 2026-12-24 | 14 | 260/255 | 1.80 | 0.90 | 79.5% | 74.0% | 24.92% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
