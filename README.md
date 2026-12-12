@@ -53,15 +53,15 @@ make report                          # after score_spreads finishes: docs/result
 <!-- results:start -->
 | Out-of-sample metric | Risk-neutral | Calibrated | Change |
 | --- | ---: | ---: | ---: |
-| Brier score | 0.1277 | 0.1307 | +0.0030 |
-| Log loss (nats) | 0.3950 | 0.4009 | +0.0059 |
-| Expected calibration error | 0.0289 | 0.0224 | -0.0065 |
+| Brier score | 0.1279 | 0.1310 | +0.0031 |
+| Log loss (nats) | 0.3955 | 0.4016 | +0.0061 |
+| Expected calibration error | 0.0282 | 0.0231 | -0.0051 |
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | MSFT | 2026-12-10 | 2026-12-24 | 14 | 437.5/432.5 | 2.85 | 0.55 | 67.0% | 59.7% | 52.12% |
-| 2 | MSFT | 2026-12-10 | 2026-12-24 | 14 | 437.5/427.5 | 4.52 | 2.05 | 69.0% | 62.1% | 25.88% |
-| 3 | GOOGL | 2026-12-10 | 2026-12-24 | 14 | 260/255 | 1.80 | 0.90 | 79.5% | 74.0% | 24.92% |
+| 1 | AMD | 2026-12-11 | 2026-12-24 | 13 | 420/415 | 2.52 | 0.25 | 56.1% | 50.3% | 15.93% |
+| 2 | MSFT | 2026-12-11 | 2026-12-24 | 13 | 435/430 | 2.18 | 0.85 | 60.3% | 56.7% | 14.05% |
+| 3 | AMD | 2026-12-11 | 2026-12-24 | 13 | 402.5/395 | 2.65 | 0.45 | 73.2% | 66.2% | 13.69% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
