@@ -54,14 +54,14 @@ make report                          # after score_spreads finishes: docs/result
 | Out-of-sample metric | Risk-neutral | Calibrated | Change |
 | --- | ---: | ---: | ---: |
 | Brier score | 0.1279 | 0.1310 | +0.0031 |
-| Log loss (nats) | 0.3955 | 0.4016 | +0.0061 |
-| Expected calibration error | 0.0282 | 0.0231 | -0.0051 |
+| Log loss (nats) | 0.3956 | 0.4017 | +0.0061 |
+| Expected calibration error | 0.0281 | 0.0232 | -0.0050 |
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | AMD | 2026-12-11 | 2026-12-24 | 13 | 420/415 | 2.52 | 0.25 | 56.1% | 50.3% | 15.93% |
-| 2 | MSFT | 2026-12-11 | 2026-12-24 | 13 | 435/430 | 2.18 | 0.85 | 60.3% | 56.7% | 14.05% |
-| 3 | AMD | 2026-12-11 | 2026-12-24 | 13 | 402.5/395 | 2.65 | 0.45 | 73.2% | 66.2% | 13.69% |
+| 1 | NVDA | 2026-12-14 | 2026-12-31 | 17 | 120/119 | 0.43 | 0.25 | 68.8% | 62.2% | 21.28% |
+| 2 | MSFT | 2026-12-14 | 2026-12-28 | 14 | 415/410 | 1.75 | 0.10 | 74.1% | 69.4% | 15.98% |
+| 3 | AMD | 2026-12-14 | 2027-01-22 | 39 | 395/390 | 3.00 | 1.00 | 60.0% | 54.7% | 50.49% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
