@@ -53,15 +53,15 @@ make report                          # after score_spreads finishes: docs/result
 <!-- results:start -->
 | Out-of-sample metric | Risk-neutral | Calibrated | Change |
 | --- | ---: | ---: | ---: |
-| Brier score | 0.1279 | 0.1310 | +0.0031 |
-| Log loss (nats) | 0.3956 | 0.4017 | +0.0061 |
-| Expected calibration error | 0.0281 | 0.0232 | -0.0049 |
+| Brier score | 0.1279 | 0.1311 | +0.0031 |
+| Log loss (nats) | 0.3957 | 0.4018 | +0.0062 |
+| Expected calibration error | 0.0280 | 0.0233 | -0.0047 |
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 2026-12-15 | 2026-12-28 | 13 | 119/118 | 0.80 | 0.05 | 54.3% | 47.7% | 149.78% |
-| 2 | NVDA | 2026-12-15 | 2026-12-28 | 13 | 119/116 | 1.60 | 0.85 | 66.9% | 59.9% | 29.70% |
-| 3 | AMD | 2026-12-15 | 2026-12-30 | 15 | 415/410 | 2.90 | 0.20 | 54.3% | 45.9% | 29.39% |
+| 1 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 116/113 | 1.20 | 0.22 | 75.0% | 70.6% | 27.82% |
+| 2 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 120/118 | 0.82 | 0.35 | 73.2% | 66.6% | 25.22% |
+| 3 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 116/111 | 1.60 | 0.69 | 75.2% | 70.9% | 16.80% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
