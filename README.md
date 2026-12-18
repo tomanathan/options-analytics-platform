@@ -59,9 +59,9 @@ make report                          # after score_spreads finishes: docs/result
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 116/113 | 1.20 | 0.22 | 75.0% | 70.6% | 27.82% |
-| 2 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 120/118 | 0.82 | 0.35 | 73.2% | 66.6% | 25.22% |
-| 3 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 116/111 | 1.60 | 0.69 | 75.2% | 70.9% | 16.80% |
+| 1 | GOOGL | 2026-12-17 | 2026-12-31 | 14 | 275/272.5 | 1.30 | 0.10 | 61.9% | 57.1% | 32.14% |
+| 2 | AMD | 2026-12-17 | 2027-01-29 | 43 | 495/490 | 3.67 | 0.14 | 54.3% | 47.9% | 96.90% |
+| 3 | NVDA | 2026-12-17 | 2026-12-31 | 14 | 136/135 | 0.42 | 0.15 | 66.8% | 59.9% | 16.38% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)

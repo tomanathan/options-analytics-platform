@@ -1,24 +1,24 @@
 # Results
 
-Source: the `gold` schema of the DuckDB file built by dbt; spreads are scored as of the 2026-12-16 session.
+Source: the `gold` schema of the DuckDB file built by dbt; spreads are scored as of the 2026-12-17 session.
 
 ## Data coverage
 
 | Underlying | First session | Last session | Sessions | Chain snapshots | Settled snapshots | Predictions |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| AAPL | 2020-01-06 | 2026-12-16 | 1,243 | 3,952 | 3,852 | 48,794 |
-| AMD | 2020-01-06 | 2026-12-16 | 1,240 | 3,947 | 3,846 | 48,781 |
-| AMZN | 2020-01-06 | 2026-12-16 | 1,239 | 3,941 | 3,840 | 48,486 |
-| DIA | 2020-01-06 | 2026-12-16 | 1,241 | 3,961 | 3,839 | 48,154 |
-| GOOGL | 2020-01-06 | 2026-12-16 | 1,234 | 3,928 | 3,827 | 48,354 |
-| META | 2022-07-01 | 2026-12-16 | 874 | 2,846 | 2,744 | 34,538 |
-| MSFT | 2020-01-06 | 2026-12-16 | 1,229 | 3,907 | 3,807 | 48,035 |
-| NVDA | 2020-01-06 | 2026-12-16 | 1,238 | 3,929 | 3,829 | 47,920 |
-| SPY | 2020-01-06 | 2026-12-16 | 1,231 | 3,961 | 3,854 | 47,863 |
-| TSLA | 2021-01-04 | 2026-12-16 | 1,089 | 3,484 | 3,384 | 42,793 |
-| XLF | 2020-01-06 | 2026-12-16 | 1,231 | 3,930 | 3,826 | 48,417 |
+| AAPL | 2020-01-06 | 2026-12-17 | 1,244 | 3,956 | 3,852 | 48,794 |
+| AMD | 2020-01-06 | 2026-12-17 | 1,241 | 3,951 | 3,846 | 48,781 |
+| AMZN | 2020-01-06 | 2026-12-17 | 1,240 | 3,945 | 3,840 | 48,486 |
+| DIA | 2020-01-06 | 2026-12-17 | 1,242 | 3,965 | 3,839 | 48,154 |
+| GOOGL | 2020-01-06 | 2026-12-17 | 1,235 | 3,932 | 3,827 | 48,354 |
+| META | 2022-07-01 | 2026-12-17 | 875 | 2,850 | 2,744 | 34,538 |
+| MSFT | 2020-01-06 | 2026-12-17 | 1,230 | 3,911 | 3,807 | 48,035 |
+| NVDA | 2020-01-06 | 2026-12-17 | 1,239 | 3,933 | 3,829 | 47,920 |
+| SPY | 2020-01-06 | 2026-12-17 | 1,232 | 3,965 | 3,854 | 47,863 |
+| TSLA | 2021-01-04 | 2026-12-17 | 1,090 | 3,488 | 3,384 | 42,793 |
+| XLF | 2020-01-06 | 2026-12-17 | 1,232 | 3,934 | 3,826 | 48,417 |
 
-In total: 1,917,444 quotes on 549,074 contracts, in 41,786 chain snapshots (an underlying, a trade date and an expiration).
+In total: 1,919,585 quotes on 549,467 contracts, in 41,830 chain snapshots (an underlying, a trade date and an expiration).
 
 ## Snapshot exclusions
 
@@ -26,8 +26,8 @@ Every chain snapshot is classified; only `ok` snapshots produce predictions. Sna
 
 | Status | Snapshots | Share | Meaning |
 | --- | ---: | ---: | --- |
-| `ok` | 40,413 | 96.7% | enters the calibration sample |
-| `unsettled` | 1,138 | 2.7% | the expiration is after the last priced session, so there is no outcome yet |
+| `ok` | 40,413 | 96.6% | enters the calibration sample |
+| `unsettled` | 1,182 | 2.8% | the expiration is after the last priced session, so there is no outcome yet |
 | `too_few_puts` | 6 | 0.0% | fewer than 4 usable puts (a positive bid and an ask at or above the bid) |
 | `no_close` | 15 | 0.0% | no official close of the underlying on the trade date |
 | `split_in_window` | 214 | 0.5% | a split between the trade date and settlement (closes are unadjusted) |
@@ -97,7 +97,7 @@ Brier change +0.0031 (95% cluster-bootstrap interval +0.0003 to +0.0061, resampl
 | 0.8-0.9 | 25,599 | 0.8481 | 0.8218 | 17,039 | 0.8509 | 0.8666 |
 | 0.9-1.0 | 33,574 | 0.9619 | 0.9573 | 28,274 | 0.9673 | 0.9683 |
 
-## Top 10 to enter (2026-12-16)
+## Top 10 to enter (2026-12-17)
 
 Passes every guard (eligible, calibrated POP ≥ 65%, credit ≥ $0.25, natural credit ≥ 50% of mid with positive natural edge, inside quoted strikes, no tail flags), 45 to 69 days to expiry, short strike 95% to below 100% of the close, ranked by annualised natural return with the POP shrunk halfway toward the market-implied POP, then annualised return on max loss and reward/risk.
 
@@ -105,71 +105,71 @@ On the rule lab's 2025-2026 hold-out, measured on 2026-10-19, this rule made 4,0
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Natural credit | Mid credit | POP calibrated | Expected return on max loss | Annualised return on max loss | Edge (% of mid) | Reward/risk | Entry score (annualised) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | SPY | 2026-12-16 | 2027-02-19 | 65 | 695/670 | 7.60 | 7.82 | 73.2% | 8.68% | 59.6% | 17.7% | 0.13 | 11.4% |
-| 2 | SPY | 2026-12-16 | 2027-02-19 | 65 | 690/680 | 3.06 | 3.27 | 73.2% | 8.90% | 61.4% | 17.0% | 0.13 | 6.8% |
-| 3 | SPY | 2026-12-16 | 2027-02-19 | 65 | 690/670 | 5.76 | 5.97 | 73.9% | 8.27% | 56.3% | 18.0% | 0.13 | 6.6% |
-| 4 | SPY | 2026-12-16 | 2027-02-19 | 65 | 680/655 | 5.76 | 5.90 | 79.1% | 6.05% | 39.0% | 17.5% | 0.11 | 5.8% |
-| 5 | SPY | 2026-12-16 | 2027-02-19 | 65 | 680/670 | 2.57 | 2.70 | 76.9% | 7.70% | 51.6% | 19.2% | 0.13 | 5.2% |
-| 6 | SPY | 2026-12-16 | 2027-02-19 | 65 | 690/675 | 4.42 | 4.66 | 73.2% | 8.35% | 56.9% | 17.2% | 0.13 | 4.4% |
-| 7 | SPY | 2026-12-16 | 2027-02-19 | 65 | 695/680 | 4.90 | 5.12 | 69.7% | 9.40% | 65.6% | 16.9% | 0.13 | 3.9% |
-| 8 | SPY | 2026-12-16 | 2027-02-19 | 65 | 695/655 | 10.79 | 11.02 | 73.9% | 7.19% | 47.7% | 17.2% | 0.12 | 1.0% |
-| 9 | SPY | 2026-12-16 | 2027-02-19 | 65 | 675/655 | 4.36 | 4.52 | 79.3% | 5.75% | 36.9% | 17.5% | 0.11 | 1.0% |
-| 10 | SPY | 2026-12-16 | 2027-02-19 | 65 | 695/675 | 6.26 | 6.50 | 69.9% | 8.85% | 61.0% | 17.0% | 0.13 | -0.3% |
+| 1 | SPY | 2026-12-17 | 2027-02-19 | 64 | 705/690 | 3.57 | 3.71 | 79.3% | 5.87% | 38.4% | 16.0% | 0.10 | 8.3% |
+| 2 | AAPL | 2026-12-17 | 2027-02-19 | 64 | 325/300 | 7.30 | 7.58 | 73.9% | 8.02% | 55.3% | 17.0% | 0.13 | 8.2% |
+| 3 | AAPL | 2026-12-17 | 2027-02-19 | 64 | 325/310 | 4.90 | 5.20 | 69.7% | 9.38% | 66.7% | 16.5% | 0.14 | 1.7% |
+| 4 | AAPL | 2026-12-17 | 2027-02-19 | 64 | 325/295 | 8.20 | 8.46 | 73.9% | 7.38% | 50.1% | 17.2% | 0.13 | 1.4% |
+| 5 | SPY | 2026-12-17 | 2027-02-19 | 64 | 710/675 | 7.83 | 8.20 | 79.1% | 6.00% | 39.4% | 17.6% | 0.11 | 1.4% |
+| 6 | SPY | 2026-12-17 | 2027-02-19 | 64 | 690/675 | 2.63 | 2.75 | 83.6% | 4.82% | 30.8% | 18.7% | 0.10 | 1.0% |
+| 7 | AAPL | 2026-12-17 | 2027-02-19 | 64 | 325/315 | 3.45 | 3.75 | 68.7% | 10.76% | 79.1% | 16.9% | 0.15 | 0.9% |
+| 8 | SPY | 2026-12-17 | 2027-02-19 | 64 | 705/675 | 6.33 | 6.46 | 79.4% | 5.32% | 34.4% | 17.1% | 0.10 | 0.3% |
+| 9 | SPY | 2026-12-17 | 2027-02-19 | 64 | 700/690 | 2.21 | 2.39 | 79.4% | 5.59% | 36.4% | 15.9% | 0.10 | -0.8% |
+| 10 | SPY | 2026-12-17 | 2027-02-19 | 64 | 690/660 | 4.60 | 4.74 | 84.4% | 4.05% | 25.4% | 18.3% | 0.09 | -2.4% |
 
 This is a ranking of a historical calibration, not trade advice: it orders spreads by what one pooled calibration map says happened on average, pulled halfway toward the probability the price implies, and that map is optimistic (see the caveats). Credits are dollars per share; the edge is the mid credit minus the calibrated fair credit, as a share of the mid credit; reward/risk is per trade; the entry score is the annualised return on max loss at the natural credit with that shrunk probability of profit, the number the rule ranks by.
 
-## Which structure serves each outcome (2026-12-16)
+## Which structure serves each outcome (2026-12-17)
 
 | Underlying | Expiry (DTE) | Up, above the 75th percentile | Up, moderately (55th to 85th) | Flat (25th to 75th) | Down, moderately (15th to 45th) | Down, below the 25th percentile | Big move, outside the 10th to 90th |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | 2027-01-15 (30d) | long call `+1 C 355`, +380.9% | bull call spread `+1 C 335 / -1 C 340`, +123.4% | iron condor `-1 P 325 / +1 P 315 / -1 C 335 / +1 C 345`, +70.6% | iron condor `-1 P 315 / +1 P 305 / -1 C 330 / +1 C 340`, +110.8% | bear put spread `+1 P 320 / -1 P 300`, +210.4% | long strangle `+1 P 280 / +1 C 355`, +307.0% |
-| AMD | 2027-01-15 (30d) | long call `+1 C 550`, +391.7% | bull call spread `+1 C 460 / -1 C 500`, +122.7% | iron condor `-1 P 430 / +1 P 400 / -1 C 500 / +1 C 530`, +78.8% | iron condor `-1 P 400 / +1 P 360 / -1 C 460 / +1 C 500`, +116.4% | bear put spread `+1 P 400 / -1 P 360`, +209.2% | long strangle `+1 P 390 / +1 C 520`, +272.8% |
-| AMZN | 2027-01-15 (30d) | bull call spread `+1 C 275 / -1 C 300`, +360.7% | bull call spread `+1 C 255 / -1 C 265`, +128.7% | iron condor `-1 P 250 / +1 P 235 / -1 C 260 / +1 C 275`, +84.1% | iron condor `-1 P 230 / +1 P 225 / -1 C 255 / +1 C 260`, +110.9% | bear put spread `+1 P 240 / -1 P 215`, +210.2% | long call `+1 C 280`, +411.8% |
-| DIA | 2027-01-15 (30d) | long call `+1 C 500`, +412.7% | bull call spread `+1 C 480 / -1 C 500`, +89.7% | iron condor `-1 P 475 / +1 P 460 / -1 C 495 / +1 C 510`, +39.4% | iron condor `-1 P 465 / +1 P 450 / -1 C 480 / +1 C 495`, +76.5% | bear put spread `+1 P 475 / -1 P 440`, +184.3% | long call `+1 C 500`, +402.6% |
-| GOOGL | 2027-01-15 (30d) | bull call spread `+1 C 300 / -1 C 315`, +357.9% | bull call spread `+1 C 270 / -1 C 280`, +130.3% | iron condor `-1 P 265 / +1 P 250 / -1 C 280 / +1 C 295`, +86.8% | iron condor `-1 P 250 / +1 P 240 / -1 C 270 / +1 C 280`, +114.6% | bear put spread `+1 P 250 / -1 P 225`, +214.1% | long strangle `+1 P 235 / +1 C 300`, +279.5% |
-| META | 2027-01-15 (30d) | long call `+1 C 745`, +352.3% | bull call spread `+1 C 685 / -1 C 720`, +126.7% | iron condor `-1 P 665 / +1 P 625 / -1 C 690 / +1 C 730`, +79.9% | iron condor `-1 P 635 / +1 P 595 / -1 C 680 / +1 C 720`, +121.8% | bear put spread `+1 P 650 / -1 P 610`, +212.7% | long strangle `+1 P 595 / +1 C 765`, +274.5% |
-| MSFT | 2027-01-15 (30d) | long call `+1 C 450`, +328.0% | bull call spread `+1 C 435 / -1 C 450`, +107.8% | iron condor `-1 P 420 / +1 P 395 / -1 C 450 / +1 C 475`, +73.1% | iron condor `-1 P 395 / +1 P 380 / -1 C 425 / +1 C 440`, +95.1% | bear put spread `+1 P 405 / -1 P 370`, +203.1% | long call `+1 C 475`, +388.1% |
-| NVDA | 2027-01-15 (30d) | bull call spread `+1 C 140 / -1 C 145`, +377.3% | bull put spread `-1 P 135 / +1 P 125`, +129.3% | iron condor `-1 P 120 / +1 P 110 / -1 C 130 / +1 C 140`, +88.8% | iron condor `-1 P 110 / +1 P 105 / -1 C 125 / +1 C 130`, +125.4% | bear put spread `+1 P 115 / -1 P 105`, +223.1% | long strangle `+1 P 105 / +1 C 140`, +265.9% |
-| SPY | 2027-01-15 (30d) | long call `+1 C 738`, +548.5% | bull call spread `+1 C 710 / -1 C 717`, +137.4% | iron condor `-1 P 696 / +1 P 682 / -1 C 710 / +1 C 724`, +90.9% | iron condor `-1 P 682 / +1 P 675 / -1 C 703 / +1 C 710`, +157.9% | bear put spread `+1 P 682 / -1 P 655`, +221.9% | long strangle `+1 P 610 / +1 C 738`, +332.9% |
-| TSLA | 2027-01-15 (30d) | bull call spread `+1 C 400 / -1 C 435`, +355.5% | bull put spread `-1 P 400 / +1 P 370`, +126.4% | iron condor `-1 P 360 / +1 P 335 / -1 C 385 / +1 C 410`, +80.1% | iron condor `-1 P 340 / +1 P 320 / -1 C 365 / +1 C 385`, +115.3% | bear put spread `+1 P 335 / -1 P 300`, +202.2% | long strangle `+1 P 310 / +1 C 410`, +255.4% |
-| XLF | 2027-01-15 (30d) | long call `+1 C 56`, +612.8% | bull call spread `+1 C 53 / -1 C 56`, +97.4% | iron condor `-1 P 53 / +1 P 51 / -1 C 55 / +1 C 57`, +55.8% | bear call spread `-1 C 53 / +1 C 55`, +51.0% | bear put spread `+1 P 53 / -1 P 50`, +188.4% | long call `+1 C 57`, +1018.8% |
+| AAPL | 2027-01-15 (29d) | long call `+1 C 350`, +417.3% | bull call spread `+1 C 335 / -1 C 340`, +109.6% | iron condor `-1 P 325 / +1 P 315 / -1 C 340 / +1 C 350`, +75.7% | bear call spread `-1 C 325 / +1 C 335`, +69.3% | bear put spread `+1 P 320 / -1 P 300`, +207.3% | long strangle `+1 P 280 / +1 C 355`, +344.6% |
+| AMD | 2027-01-15 (29d) | bull put spread `-1 P 600 / +1 P 580`, +493.6% | bull put spread `-1 P 570 / +1 P 520`, +134.0% | iron condor `-1 P 500 / +1 P 460 / -1 C 540 / +1 C 580`, +79.2% | iron condor `-1 P 430 / +1 P 410 / -1 C 510 / +1 C 530`, +118.3% | bear put spread `+1 P 460 / -1 P 410`, +200.2% | long strangle `+1 P 440 / +1 C 580`, +256.2% |
+| AMZN | 2027-01-15 (29d) | bull call spread `+1 C 280 / -1 C 300`, +356.2% | bull call spread `+1 C 265 / -1 C 275`, +120.4% | iron condor `-1 P 255 / +1 P 245 / -1 C 270 / +1 C 280`, +70.9% | iron condor `-1 P 245 / +1 P 235 / -1 C 260 / +1 C 270`, +121.7% | bear put spread `+1 P 250 / -1 P 225`, +209.8% | long call `+1 C 290`, +433.8% |
+| DIA | 2027-01-15 (29d) | long call `+1 C 510`, +382.7% | bull call spread `+1 C 490 / -1 C 510`, +70.2% | iron condor `-1 P 490 / +1 P 470 / -1 C 500 / +1 C 520`, +33.7% | bear call spread `-1 C 485 / +1 C 505`, +42.6% | bear put spread `+1 P 485 / -1 P 450`, +175.2% | long strangle `+1 P 430 / +1 C 510`, +330.6% |
+| GOOGL | 2027-01-15 (29d) | bull call spread `+1 C 300 / -1 C 320`, +359.5% | bull call spread `+1 C 280 / -1 C 300`, +125.5% | iron condor `-1 P 275 / +1 P 265 / -1 C 300 / +1 C 310`, +70.2% | iron condor `-1 P 260 / +1 P 250 / -1 C 280 / +1 C 290`, +122.7% | bear put spread `+1 P 270 / -1 P 245`, +205.6% | long strangle `+1 P 240 / +1 C 310`, +272.2% |
+| META | 2027-01-15 (29d) | bull call spread `+1 C 775 / -1 C 840`, +345.9% | bull call spread `+1 C 720 / -1 C 760`, +116.8% | iron condor `-1 P 695 / +1 P 660 / -1 C 725 / +1 C 760`, +79.2% | iron condor `-1 P 635 / +1 P 615 / -1 C 705 / +1 C 725`, +115.0% | bear put spread `+1 P 675 / -1 P 615`, +209.5% | long strangle `+1 P 600 / +1 C 790`, +279.2% |
+| MSFT | 2027-01-15 (29d) | long call `+1 C 475`, +342.2% | bull call spread `+1 C 445 / -1 C 465`, +113.4% | iron condor `-1 P 435 / +1 P 415 / -1 C 465 / +1 C 485`, +71.7% | iron condor `-1 P 420 / +1 P 395 / -1 C 440 / +1 C 465`, +98.7% | bear put spread `+1 P 425 / -1 P 385`, +206.7% | long strangle `+1 P 375 / +1 C 485`, +275.7% |
+| NVDA | 2027-01-15 (29d) | bull call spread `+1 C 160 / -1 C 165`, +370.4% | bull put spread `-1 P 150 / +1 P 140`, +108.9% | iron condor `-1 P 130 / +1 P 125 / -1 C 160 / +1 C 165`, +60.1% | bear call spread `-1 C 130 / +1 C 140`, +68.4% | bear call spread `-1 C 120 / +1 C 125`, +218.3% | bear put spread `+1 P 115 / -1 P 110`, +235.6% |
+| SPY | 2027-01-15 (29d) | long call `+1 C 748`, +527.1% | bull call spread `+1 C 726 / -1 C 741`, +123.1% | iron condor `-1 P 719 / +1 P 705 / -1 C 734 / +1 C 748`, +88.7% | iron condor `-1 P 698 / +1 P 690 / -1 C 726 / +1 C 734`, +135.5% | bear put spread `+1 P 705 / -1 P 676`, +220.0% | long call `+1 C 748`, +537.3% |
+| TSLA | 2027-01-15 (29d) | bull call spread `+1 C 415 / -1 C 450`, +349.5% | bull call spread `+1 C 385 / -1 C 405`, +121.8% | iron condor `-1 P 370 / +1 P 345 / -1 C 390 / +1 C 415`, +77.8% | iron condor `-1 P 340 / +1 P 330 / -1 C 380 / +1 C 390`, +120.3% | bear put spread `+1 P 355 / -1 P 320`, +206.8% | long call `+1 C 430`, +392.3% |
+| XLF | 2027-01-15 (29d) | long call `+1 C 56`, +365.7% | bull put spread `-1 P 58 / +1 P 53`, +63.8% | iron condor `-1 P 54 / +1 P 51 / -1 C 55 / +1 C 58`, +31.0% | bear put spread `+1 P 55 / -1 P 53`, +47.0% | long put `+1 P 53`, +147.9% | long strangle `+1 P 51 / +1 C 58`, +360.5% |
 
 Fill: natural (long legs at the ask, short legs at the bid); target 35 days to expiry, using each underlying's expiry with a distribution nearest to it; calibration map `production`. Each cell is the structure kind with the highest return if right among those whose probability of profit given the outcome is at least 50%, its legs (signed quantity, right, strike) and its return if right: the expected profit and loss on max loss when the price at expiry lands in the outcome's range. The outcomes are quantile ranges of the calibrated distribution. This is a measurement of how each structure pays under each outcome, not advice; the same numbers are on the Structures tab (`/api/structures/map`).
 
-## Top put credit spreads (2026-12-16)
+## Top put credit spreads (2026-12-17)
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss | Annualised return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 116/113 | 1.20 | 0.22 | 75.0% | 70.6% | 27.82% | 60065.6% |
-| 2 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 120/118 | 0.82 | 0.35 | 73.2% | 66.6% | 25.22% | 35108.5% |
-| 3 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 116/111 | 1.60 | 0.69 | 75.2% | 70.9% | 16.80% | 5636.4% |
-| 4 | GOOGL | 2026-12-16 | 2026-12-30 | 14 | 260/255 | 1.85 | 0.95 | 73.2% | 66.6% | 16.67% | 5466.2% |
-| 5 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 122/118 | 1.57 | 0.75 | 73.2% | 66.6% | 14.60% | 3390.0% |
-| 6 | NVDA | 2026-12-16 | 2026-12-30 | 14 | 123/121 | 0.97 | 0.20 | 58.5% | 51.2% | 13.87% | 2855.8% |
-| 7 | MSFT | 2026-12-16 | 2026-12-30 | 14 | 410/405 | 1.70 | 0.35 | 73.9% | 67.9% | 13.43% | 2573.2% |
-| 8 | META | 2026-12-16 | 2027-01-29 | 44 | 670/660 | 5.93 | 1.80 | 60.0% | 54.7% | 48.30% | 2529.0% |
-| 9 | AMD | 2026-12-16 | 2026-12-30 | 14 | 450/440 | 4.51 | 1.21 | 61.9% | 57.3% | 12.84% | 2231.5% |
-| 10 | AMD | 2026-12-16 | 2026-12-30 | 14 | 450/437.5 | 5.62 | 1.65 | 61.9% | 57.3% | 12.73% | 2172.0% |
+| 1 | GOOGL | 2026-12-17 | 2026-12-31 | 14 | 275/272.5 | 1.30 | 0.10 | 61.9% | 57.1% | 32.14% | 142949.6% |
+| 2 | AMD | 2026-12-17 | 2027-01-29 | 43 | 495/490 | 3.67 | 0.14 | 54.3% | 47.9% | 96.90% | 31354.2% |
+| 3 | NVDA | 2026-12-17 | 2026-12-31 | 14 | 136/135 | 0.42 | 0.15 | 66.8% | 59.9% | 16.38% | 5124.0% |
+| 4 | AMD | 2026-12-17 | 2026-12-31 | 14 | 497.5/492.5 | 2.48 | 0.71 | 57.5% | 50.9% | 16.26% | 4983.3% |
+| 5 | AMD | 2026-12-17 | 2026-12-31 | 14 | 502.5/492.5 | 4.98 | 2.81 | 57.5% | 50.9% | 15.67% | 4351.0% |
+| 6 | AMD | 2026-12-17 | 2026-12-31 | 14 | 502.5/497.5 | 2.50 | 0.20 | 57.5% | 50.9% | 15.08% | 3790.6% |
+| 7 | NVDA | 2026-12-17 | 2026-12-31 | 14 | 136/134 | 0.82 | 0.20 | 66.8% | 59.9% | 13.91% | 2883.9% |
+| 8 | NVDA | 2026-12-17 | 2026-12-31 | 14 | 136/132 | 1.62 | 1.35 | 66.8% | 59.9% | 13.60% | 2679.7% |
+| 9 | TSLA | 2026-12-17 | 2026-12-31 | 14 | 375/372.5 | 1.17 | 0.60 | 60.0% | 53.0% | 13.38% | 2542.3% |
+| 10 | NVDA | 2026-12-17 | 2026-12-31 | 14 | 134/132 | 0.80 | 0.20 | 66.8% | 59.9% | 13.30% | 2492.8% |
 
 Credits are dollars per share. POP is the probability the underlying settles above the breakeven; return on max loss is the expected return over the trade as a share of the maximum loss, which is the collateral held, annualised in the last column.
 
 ![Eligible spreads](img/spread_scores.png)
 
-## Top spreads by edge (2026-12-16)
+## Top spreads by edge (2026-12-17)
 
 | Rank (edge) | Underlying | Expiration | Short/long | Mid credit | Natural credit | Fair credit | Edge | Edge (% of mid) | POP calibrated | POP risk-neutral | Price-implied POP | POP gap | Reward/risk |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | SPY | 2027-01-15 | 555/520 | 0.27 | 0.25 | 0.05 | +0.21 | 80.5% | 99.9% | 99.0% | 99.2% | +0.6 pp | 0.16 |
-| 2 | SPY | 2027-01-15 | 575/520 | 0.49 | 0.48 | 0.10 | +0.40 | 80.2% | 99.7% | 98.5% | 99.1% | +0.6 pp | 0.18 |
-| 3 | SPY | 2027-01-29 | 555/520 | 0.42 | 0.40 | 0.08 | +0.34 | 79.9% | 99.7% | 98.3% | 98.8% | +0.9 pp | 0.21 |
-| 4 | DIA | 2027-01-15 | 420/385 | 0.40 | 0.23 | 0.08 | +0.32 | 79.0% | 99.3% | 97.8% | 98.9% | +0.5 pp | 0.21 |
-| 5 | SPY | 2026-12-31 | 609/575 | 0.26 | 0.25 | 0.06 | +0.20 | 78.6% | 99.7% | 98.7% | 99.2% | +0.5 pp | 0.16 |
+| 1 | SPY | 2027-01-15 | 610/575 | 0.33 | 0.32 | 0.06 | +0.27 | 81.1% | 99.7% | 98.5% | 99.0% | +0.7 pp | 0.20 |
+| 2 | SPY | 2027-01-29 | 575/540 | 0.31 | 0.29 | 0.06 | +0.25 | 80.3% | 99.7% | 98.7% | 99.1% | +0.6 pp | 0.18 |
+| 3 | SPY | 2027-01-29 | 595/540 | 0.60 | 0.58 | 0.12 | +0.48 | 79.5% | 99.5% | 98.1% | 98.9% | +0.6 pp | 0.21 |
+| 4 | TSLA | 2026-12-31 | 310/280 | 0.35 | 0.28 | 0.07 | +0.28 | 79.0% | 99.5% | 97.9% | 98.8% | +0.6 pp | 0.21 |
+| 5 | SPY | 2026-12-31 | 647/611 | 0.31 | 0.29 | 0.07 | +0.24 | 78.6% | 99.7% | 98.3% | 99.2% | +0.6 pp | 0.17 |
 
 Edge measures the mid credit against one pooled calibration map, so it is the historical variance risk premium applied to this chain, not a contract-specific mispricing; it is correlated across strikes, concentrated in the far tail, and partly the half-spread the natural credit gives up. Price-implied POP is the maximum loss over the width, the probability of profit at which the price breaks even, and the POP gap is the calibrated POP minus it: the same information as the edge in probability units. Out of sample, predictions with a raw probability under 2% saw 79 breaches in 54,717, which is how thin the evidence for the far tail is.
 
 ## How to read this
 
-Under the risk-neutral CDF built from the same mid quotes, a spread's expected return on max loss is roughly the cash rate by construction, so any edge comes from the calibration map, which is an estimate of the variance risk premium: the gap between the probabilities the option market implies and the frequencies that followed. Across the 1,392 eligible spreads of the latest session the median annualised return is 1.4% under the risk-neutral CDF and 62.8% after calibration, against a cash rate of 3.6%.
+Under the risk-neutral CDF built from the same mid quotes, a spread's expected return on max loss is roughly the cash rate by construction, so any edge comes from the calibration map, which is an estimate of the variance risk premium: the gap between the probabilities the option market implies and the frequencies that followed. Across the 1,409 eligible spreads of the latest session the median annualised return is 1.3% under the risk-neutral CDF and 63.0% after calibration, against a cash rate of 3.6%.
 
 ## Caveats
 
