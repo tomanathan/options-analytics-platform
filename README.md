@@ -53,15 +53,15 @@ make report                          # after score_spreads finishes: docs/result
 <!-- results:start -->
 | Out-of-sample metric | Risk-neutral | Calibrated | Change |
 | --- | ---: | ---: | ---: |
-| Brier score | 0.1279 | 0.1311 | +0.0031 |
-| Log loss (nats) | 0.3957 | 0.4018 | +0.0062 |
-| Expected calibration error | 0.0280 | 0.0233 | -0.0047 |
+| Brier score | 0.1282 | 0.1314 | +0.0032 |
+| Log loss (nats) | 0.3963 | 0.4026 | +0.0064 |
+| Expected calibration error | 0.0271 | 0.0241 | -0.0030 |
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | GOOGL | 2026-12-17 | 2026-12-31 | 14 | 275/272.5 | 1.30 | 0.10 | 61.9% | 57.1% | 32.14% |
-| 2 | AMD | 2026-12-17 | 2027-01-29 | 43 | 495/490 | 3.67 | 0.14 | 54.3% | 47.9% | 96.90% |
-| 3 | NVDA | 2026-12-17 | 2026-12-31 | 14 | 136/135 | 0.42 | 0.15 | 66.8% | 59.9% | 16.38% |
+| 1 | NVDA | 2026-12-18 | 2026-12-31 | 13 | 138/137 | 0.56 | 0.10 | 59.9% | 56.0% | 40.56% |
+| 2 | MSFT | 2026-12-18 | 2026-12-31 | 13 | 447.5/442.5 | 2.20 | 0.95 | 68.6% | 61.9% | 24.48% |
+| 3 | NVDA | 2026-12-18 | 2026-12-31 | 13 | 141/140 | 0.55 | 0.30 | 54.1% | 46.0% | 21.65% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
