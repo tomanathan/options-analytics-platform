@@ -54,14 +54,14 @@ make report                          # after score_spreads finishes: docs/result
 | Out-of-sample metric | Risk-neutral | Calibrated | Change |
 | --- | ---: | ---: | ---: |
 | Brier score | 0.1282 | 0.1314 | +0.0032 |
-| Log loss (nats) | 0.3963 | 0.4026 | +0.0064 |
-| Expected calibration error | 0.0271 | 0.0241 | -0.0030 |
+| Log loss (nats) | 0.3963 | 0.4026 | +0.0063 |
+| Expected calibration error | 0.0272 | 0.0241 | -0.0031 |
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 2026-12-18 | 2026-12-31 | 13 | 138/137 | 0.56 | 0.10 | 59.9% | 56.0% | 40.56% |
-| 2 | MSFT | 2026-12-18 | 2026-12-31 | 13 | 447.5/442.5 | 2.20 | 0.95 | 68.6% | 61.9% | 24.48% |
-| 3 | NVDA | 2026-12-18 | 2026-12-31 | 13 | 141/140 | 0.55 | 0.30 | 54.1% | 46.0% | 21.65% |
+| 1 | META | 2026-12-21 | 2026-12-31 | 10 | 715/707.5 | 2.80 | 1.80 | 68.6% | 61.9% | 11.09% |
+| 2 | AMZN | 2026-12-21 | 2026-12-31 | 10 | 267.5/265 | 0.93 | 0.71 | 68.6% | 61.6% | 9.83% |
+| 3 | TSLA | 2026-12-21 | 2027-01-04 | 14 | 370/360 | 2.65 | 0.10 | 80.8% | 77.7% | 12.72% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
