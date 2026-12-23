@@ -59,9 +59,9 @@ make report                          # after score_spreads finishes: docs/result
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | META | 2026-12-21 | 2026-12-31 | 10 | 715/707.5 | 2.80 | 1.80 | 68.6% | 61.9% | 11.09% |
-| 2 | AMZN | 2026-12-21 | 2026-12-31 | 10 | 267.5/265 | 0.93 | 0.71 | 68.6% | 61.6% | 9.83% |
-| 3 | TSLA | 2026-12-21 | 2027-01-04 | 14 | 370/360 | 2.65 | 0.10 | 80.8% | 77.7% | 12.72% |
+| 1 | TSLA | 2026-12-22 | 2027-01-04 | 13 | 385/380 | 2.24 | 1.30 | 66.7% | 59.9% | 26.62% |
+| 2 | TSLA | 2026-12-22 | 2027-01-04 | 13 | 387.5/380 | 3.07 | 1.85 | 66.7% | 59.9% | 16.58% |
+| 3 | TSLA | 2026-12-22 | 2027-01-04 | 13 | 385/377.5 | 2.69 | 1.40 | 68.6% | 61.0% | 15.98% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
