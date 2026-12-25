@@ -53,15 +53,15 @@ make report                          # after score_spreads finishes: docs/result
 <!-- results:start -->
 | Out-of-sample metric | Risk-neutral | Calibrated | Change |
 | --- | ---: | ---: | ---: |
-| Brier score | 0.1282 | 0.1314 | +0.0032 |
-| Log loss (nats) | 0.3963 | 0.4026 | +0.0063 |
-| Expected calibration error | 0.0272 | 0.0240 | -0.0032 |
+| Brier score | 0.1282 | 0.1313 | +0.0032 |
+| Log loss (nats) | 0.3962 | 0.4025 | +0.0063 |
+| Expected calibration error | 0.0273 | 0.0240 | -0.0033 |
 
 | Rank | Underlying | Session | Expiration | DTE | Short/long | Mid credit | Natural credit | POP calibrated | POP risk-neutral | Expected return on max loss |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 2026-12-23 | 2027-01-06 | 14 | 139/138 | 0.74 | 0.15 | 56.8% | 50.7% | 99.29% |
-| 2 | XLF | 2026-12-23 | 2027-01-22 | 30 | 55/54.5 | 0.32 | 0.01 | 69.8% | 63.4% | 92.49% |
-| 3 | AMZN | 2026-12-23 | 2027-01-06 | 14 | 272.5/270 | 1.00 | 0.40 | 73.1% | 66.6% | 21.98% |
+| 1 | AMD | 2026-12-24 | 2027-01-06 | 13 | 480/472.5 | 4.73 | 0.35 | 59.9% | 53.2% | 43.66% |
+| 2 | AMD | 2026-12-24 | 2027-01-06 | 13 | 480/467.5 | 7.00 | 2.80 | 59.9% | 54.4% | 28.44% |
+| 3 | AMD | 2026-12-24 | 2027-01-06 | 13 | 480/462.5 | 8.55 | 4.60 | 59.9% | 54.4% | 19.59% |
 <!-- results:end -->
 
 ![Reliability diagram of out-of-sample probabilities, risk-neutral and calibrated](docs/img/calibration.png)
